@@ -10,6 +10,6 @@ Frameworks:  GitHub, VS Code,  Power BI, Tableau
 
 📫 Connect with Me
 
-github:https://github.com/Rajlakshmi06
+Github: https://github.com/Rajlakshmi06
 
-LinkedIn:https://www.linkedin.com/in/raj-lakshmi-singh-85a49a40b
+LinkedIn: https://www.linkedin.com/in/raj-lakshmi-singh-85a49a40b
